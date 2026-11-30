@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PiRhoSoft — Apps</title>
+  <meta name="description" content="PiRhoSoft makes simple, private Android apps for study and daily life.">
+  <style>
+    :root {
+      --bg: #f7f8f6; --card: #ffffff; --text: #1f2a24; --muted: #5b6b62;
+      --accent: #1f7a55; --line: #e2e8e4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #121714; --card: #1b221e; --text: #e6ece8; --muted: #9db0a5; --accent: #5cc396; --line: #2b3530; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+      line-height: 1.6; font-size: 16px;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 18px 48px; }
+    h1 { font-size: 34px; margin: 0; letter-spacing: -0.5px; }
+    .tagline { color: var(--muted); margin: 4px 0 28px; }
+    h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin: 0 0 10px; }
+    .app { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 12px 0; }
+    .app h3 { margin: 0; font-size: 21px; }
+    .app p { margin: 6px 0 12px; }
+    .status { display: inline-block; font-size: 13px; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 1px 10px; margin-left: 8px; vertical-align: middle; }
+    .links a { color: var(--accent); margin-right: 16px; font-weight: 600; text-decoration: none; }
+    .links a:hover { text-decoration: underline; }
+    footer { color: var(--muted); font-size: 14px; text-align: center; margin-top: 36px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>PiRhoSoft</h1>
+  <p class="tagline">Simple, private Android apps for study and daily life.</p>
+
+  <h2>Apps</h2>
+  <div class="app">
+    <h3>AmalNama <span class="status">Coming soon to Google Play</span></h3>
+    <p>Daily study routine, checklist, salat tracker, jikr counter, Daily Ibadah notes and BCS/IELTS vocabulary — all stored on your phone only.</p>
+    <div class="links">
+      <a href="/amalnama/privacy/">Privacy policy</a>
+      <a href="mailto:app.amalnama@gmail.com">Contact</a>
+    </div>
+  </div>
+
+  <footer>© 2026 PiRhoSoft</footer>
+</main>
+</body>
+</html>
